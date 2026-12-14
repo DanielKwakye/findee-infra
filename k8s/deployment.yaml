@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: findee-container
-          image: danielkwakye1000/findee:v63
+          image: danielkwakye1000/findee:v64
           ports:
             - containerPort: 3002
 #          env:
